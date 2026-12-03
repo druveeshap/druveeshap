@@ -8,7 +8,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=druveeshap&color=ff2fd6&style=for-the-badge&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/github/followers/druveeshap?style=for-the-badge&color=6a0dad&labelColor=0f0c29&logo=github" />
 </p>
 
@@ -47,31 +46,37 @@
   <img src="https://img.shields.io/badge/LLM%20APIs-0f0c29?style=for-the-badge" />
 </p>
 
+**Tools &amp; Practices**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Tools" />
+  <br/>
+  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6a0dad?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TDD-ff2fd6?style=for-the-badge" />
+</p>
+
+**Design &amp; Music**
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ableton&theme=dark" alt="Design and music" />
+  <br/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/FL%20Studio-FF7F00?style=for-the-badge&logo=flstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cubase-C8102E?style=for-the-badge" />
 </p>
 
 ## Stats 📊
 
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=druveeshap&theme=radical&hide_border=true&background=0f0c29&ring=ff2fd6&fire=ff2fd6&currStreakLabel=ff2fd6" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=druveeshap&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=ff2fd6&icon_color=b266ff&text_color=ede3f7&count_private=true&include_all_commits=true" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=druveeshap&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=ff2fd6&text_color=ede3f7&langs_count=6" />
-    </td>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=druveeshap&theme=radical" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=druveeshap&theme=radical" width="95%" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=druveeshap&bg_color=0f0c29&color=ede3f7&line=ff2fd6&point=b266ff&area=true&area_color=6a0dad&hide_border=true" width="95%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=druveeshap&theme=radical&hide_border=true&background=0f0c29&ring=ff2fd6&fire=ff2fd6&currStreakLabel=ff2fd6" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=druveeshap&theme=radical" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=druveeshap&theme=radical" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=druveeshap&theme=radical" height="180" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2fd6,50:6a0dad,100:0f0c29&height=120&section=footer" width="100%" />
