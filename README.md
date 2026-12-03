@@ -12,7 +12,7 @@
 
 <br/>
 
-```bash
+```text
 druveesha@meowbook:~$ whoami
 druveesha perera
 software engineering @ IIT / university of westminster
