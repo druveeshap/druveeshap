@@ -7,15 +7,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=FF2FD6&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Druveesha+%F0%9F%91%8B;Software+Engineering+undergrad+%F0%9F%8E%93;Full-stack+%E2%80%A2+AI-powered+%E2%80%A2+User-focused+%E2%9C%A8;I+design+%F0%9F%8E%A8+%E2%86%92+I+build+%F0%9F%92%BB+%E2%86%92+I+ship+%F0%9F%9A%80" alt="Typing intro" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/druveeshap?style=for-the-badge&color=6a0dad&labelColor=0f0c29&logo=github" />
-</p>
 
 ---
 
-<h3 align="center">💻 Full-Stack Developer &nbsp;|&nbsp; 🎨 UI/UX Designer</h3>
+<h3 align="center"> Full-Stack Developer &nbsp;|&nbsp; UI/UX Designer</h3>
 
-## Tech Stack 🛠️
+## Tech Stack 
 
 **Languages**
 <p>
@@ -50,7 +47,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Tools" />
   <br/>
-  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6a0dad?style=for-the-badge" />
   <img src="https://img.shields.io/badge/TDD-ff2fd6?style=for-the-badge" />
 </p>
 
@@ -58,9 +54,8 @@
 <p>
   <img src="https://skillicons.dev/icons?i=figma,ps,ai,ableton&theme=dark" alt="Design and music" />
   <br/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
   <img src="https://img.shields.io/badge/FL%20Studio-FF7F00?style=for-the-badge&logo=flstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cubase-C8102E?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Cubase-C8102E?style=for-the-badge&logo=steinberg&logoColor=white" />
 </p>
 
 ## Stats 📊
@@ -71,12 +66,5 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=druveeshap&theme=radical&hide_border=true&background=0f0c29&ring=ff2fd6&fire=ff2fd6&currStreakLabel=ff2fd6" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=druveeshap&theme=radical" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=druveeshap&theme=radical" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=druveeshap&theme=radical" height="180" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2fd6,50:6a0dad,100:0f0c29&height=120&section=footer" width="100%" />
