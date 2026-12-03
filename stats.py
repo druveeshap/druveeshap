@@ -173,7 +173,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
   </g>
 
   <g class="rise"><g class="float">
-    <image x="{AX}" y="{AY}" width="{AW}" height="{AH}" href="data:image/webp;base64,{alien}" xlink:href="data:image/webp;base64,{alien}"/>
+    <image x="{AX}" y="{AY}" width="{AW}" height="{AH}" href="data:image/webp;base64,{alien}"/>
   </g></g>
   <g class="ufo">
     <polygon class="beam" points="{BX - 26},92 {BX + 26},92 {BX + 160},{H} {BX - 160},{H}" fill="url(#beamg)"/>
