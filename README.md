@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="a cat in sunglasses hacking on a toy laptop while green code rains down" />
+  <img src="banner.svg" width="100%" alt="a cat in sunglasses hacking on a toy laptop while green code rains down" />
 </p>
 
 <p align="center">
@@ -31,11 +31,11 @@ open to .......... swe internships (the cat in the banner needs a job)
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="assets/thinking-cat.jpg" width="300" alt="cat thinking hard in front of java code" /><br/>
+      <img src="thinking-cat.jpg" width="300" alt="cat thinking hard in front of java code" /><br/>
       <sub>me reading code i wrote last week like a stranger wrote it</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/intern-cat.jpg" width="230" alt="kitten in glasses and a pink tie holding a laptop" /><br/>
+      <img src="intern-cat.jpg" width="230" alt="kitten in glasses and a pink tie holding a laptop" /><br/>
       <sub>me showing up to standup after pushing straight to main</sub>
     </td>
   </tr>
@@ -48,8 +48,8 @@ open to .......... swe internships (the cat in the banner needs a job)
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,php,cpp,html,css,react,nextjs,tailwind,bootstrap,nodejs,fastapi,laravel&perline=15&theme=dark" /><br/>
   <img src="https://skillicons.dev/icons?i=spring,postgres,mysql,mongodb,sqlite,docker,git,github,figma,ps,ai,ableton&perline=12&theme=dark" />
-  <img src="assets/cubase.svg" width="48" alt="Cubase" title="Cubase" />
-  <img src="assets/flstudio.svg" width="48" alt="FL Studio" title="FL Studio" />
+  <img src="cubase.svg" width="48" alt="Cubase" title="Cubase" />
+  <img src="flstudio.svg" width="48" alt="FL Studio" title="FL Studio" />
 </p>
 
 <br/>
