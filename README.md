@@ -29,13 +29,7 @@ open to .......... swe internships (the cat in the banner needs a job)
     <td align="center" width="50%">
       <img src="thinking-cat.jpg" width="300" alt="cat thinking hard in front of java code" /><br/>
       <sub>me reading code i wrote last week like a stranger wrote it</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="intern-cat.jpg" width="230" alt="kitten in glasses and a pink tie holding a laptop" /><br/>
-      <sub>me showing up to standup after pushing straight to main</sub>
-    </td>
-  </tr>
-</table>
+    </td
 
 <br/>
 
