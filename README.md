@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=druveeshap&background=010803&border=1f5f2e&border_radius=10&stroke=0f3d1c&ring=00ff41&fire=00ff41&currStreakNum=eafff0&sideNums=eafff0&currStreakLabel=00ff41&sideLabels=7dffa3&dates=4f8f5f" height="170" />
+  <img src="https://raw.githubusercontent.com/druveeshap/druveeshap/output/stats.svg" width="100%" alt="streak stats with an alien cat being beamed up" />
 </p>
 
 <p align="center">
