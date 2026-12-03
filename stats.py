@@ -123,12 +123,12 @@ for i, (num, label, joke) in enumerate(TILES):
     x = TX0 + i * TW_
     d = .4 + i * .25
     tiles.append(f'''<g class="up" style="animation-delay:{d:.2f}s">
-    <text x="{x}" y="196" font-family="{HEAVY}" font-size="78" font-weight="900" fill="#eafff0" filter="url(#glow)">{esc(num)}</text>
-    <text x="{x + 2}" y="228" font-family="{SANS}" font-size="15" font-weight="700" letter-spacing="3" fill="{GREEN}">{esc(label.upper())}</text>
-    <text x="{x + 2}" y="254" font-family="{SANS}" font-size="15" font-style="italic" fill="#8fd3a1">{esc(joke)}</text>
+    <text x="{x}" y="156" font-family="{HEAVY}" font-size="78" font-weight="900" fill="#eafff0" filter="url(#glow)">{esc(num)}</text>
+    <text x="{x + 2}" y="188" font-family="{SANS}" font-size="15" font-weight="700" letter-spacing="3" fill="{GREEN}">{esc(label.upper())}</text>
+    <text x="{x + 2}" y="214" font-family="{SANS}" font-size="15" font-style="italic" fill="#8fd3a1">{esc(joke)}</text>
   </g>''')
     if i:
-        tiles.append(f'<rect x="{x - 22}" y="140" width="1" height="120" fill="{GREEN}" opacity=".2"/>')
+        tiles.append(f'<rect x="{x - 22}" y="100" width="1" height="120" fill="{GREEN}" opacity=".2"/>')
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <style>
@@ -164,16 +164,11 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
   {stars}
   {shooting}
 
-  <g class="up" style="animation-delay:.1s">
-    <circle class="ping" cx="64" cy="70" r="5" fill="#ff2fd6"/><circle cx="64" cy="70" r="5" fill="#ff2fd6"/>
-    <text x="80" y="76" font-family="{SANS}" font-size="15" font-weight="700" letter-spacing="3" fill="#ff2fd6">INCOMING TRANSMISSION</text>
-    <text x="56" y="108" font-family="{SANS}" font-size="22" fill="#cfeedd">lowk getting stalked rn</text>
-  </g>
   {"".join(tiles)}
   <g class="up" style="animation-delay:1.3s">
-    <rect x="56" y="300" width="620" height="64" rx="32" fill="{GREEN}" fill-opacity=".07" stroke="{GREEN}" stroke-opacity=".35"/>
-    <circle class="blink" cx="86" cy="332" r="6" fill="{GREEN}"/>
-    <text x="104" y="338" font-family="{SANS}" font-size="18" fill="#cfeedd">last commit <tspan font-weight="700" fill="#fff">{esc(last_val)}</tspan>
+    <rect x="56" y="260" width="620" height="64" rx="32" fill="{GREEN}" fill-opacity=".07" stroke="{GREEN}" stroke-opacity=".35"/>
+    <circle class="blink" cx="86" cy="292" r="6" fill="{GREEN}"/>
+    <text x="104" y="298" font-family="{SANS}" font-size="18" fill="#cfeedd">last commit <tspan font-weight="700" fill="#fff">{esc(last_val)}</tspan>
       <tspan fill="#5aa86e">·</tspan> <tspan font-style="italic" fill="#8fd3a1">{esc(last_joke)}</tspan></text>
   </g>
 
