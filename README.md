@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/druveeshap/druveeshap/output/stats.svg" width="100%" alt="streak stats with an alien cat being beamed up" />
+  <img src="https://raw.githubusercontent.com/druveeshap/druveeshap/output/stats.svg?v=2" width="100%" alt="streak stats with an alien cat being beamed up" />
 </p>
 
 <p align="center">
