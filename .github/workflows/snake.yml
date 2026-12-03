@@ -17,17 +17,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#00ff41&color_dots=#0b1f12,#0e4d1f,#109c3a,#1fd655,#00ff41&color_dot_border=#010803
-
+      # runs first: the snake step below runs in docker as root and locks the dist folder
       - name: alien stats card
         run: python3 stats.py dist/stats.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
+
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#00ff41&color_dots=#0b1f12,#0e4d1f,#109c3a,#1fd655,#00ff41&color_dot_border=#010803
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
