@@ -47,21 +47,6 @@
   <img src="https://img.shields.io/badge/LLM%20APIs-0f0c29?style=for-the-badge" />
 </p>
 
-**Tools &amp; Practices**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Tools" />
-  <br/>
-  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6a0dad?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/TDD-ff2fd6?style=for-the-badge" />
-</p>
-
-**Design &amp; Music**
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ableton&theme=dark" alt="Design and music" />
-  <br/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/FL%20Studio-FF7F00?style=for-the-badge&logo=flstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cubase-C8102E?style=for-the-badge" />
 </p>
 
 ## Stats 📊
