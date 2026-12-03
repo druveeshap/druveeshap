@@ -1,0 +1,46 @@
+# Builds the contribution snake and the alien stats card, then merges them with terminal.svg into profile.svg.
+# Runs once a day, and on every push to main. Output goes to the "output" branch.
+name: contribution snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # runs first: the snake step below runs in docker as root and locks the dist folder
+      - name: alien stats card
+        run: python3 stats.py dist/stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#00ff41&color_dots=#0b1f12,#0e4d1f,#109c3a,#1fd655,#00ff41&color_dot_border=#010803
+
+      # glue terminal + snake + stats into ONE image so they all appear together
+      - name: combine into profile.svg
+        run: |
+          sudo chown -R $(id -u):$(id -g) dist
+          python3 combine.py terminal.svg dist/snake.svg dist/stats.svg dist/profile.svg
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
