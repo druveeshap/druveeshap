@@ -6,10 +6,6 @@
   <code>ml enthusiast</code> &nbsp;·&nbsp; <code>full-stack dev</code> &nbsp;·&nbsp; <code>ux designer</code> &nbsp;·&nbsp; <code>professional bug relocator</code>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/druveeshap?style=flat-square&color=00ff41&labelColor=0d1117&label=fellow%20cats" />
-</p>
-
 <br/>
 
 ```text
