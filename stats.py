@@ -167,7 +167,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
   <g class="up" style="animation-delay:.1s">
     <circle class="ping" cx="64" cy="70" r="5" fill="#ff2fd6"/><circle cx="64" cy="70" r="5" fill="#ff2fd6"/>
     <text x="80" y="76" font-family="{SANS}" font-size="15" font-weight="700" letter-spacing="3" fill="#ff2fd6">INCOMING TRANSMISSION</text>
-    <text x="56" y="108" font-family="{SANS}" font-size="22" fill="#cfeedd">the aliens have been watching druveesha code.</text>
+    <text x="56" y="108" font-family="{SANS}" font-size="22" fill="#cfeedd">lowk getting stalked rn</text>
   </g>
   {"".join(tiles)}
   <g class="up" style="animation-delay:1.3s">
