@@ -26,7 +26,7 @@
 ### `$ git log --graph`
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=druveeshap&theme=github_dark" width="100%" alt="druveeshap's contribution graph" />
+  <img src="https://raw.githubusercontent.com/druveeshap/druveeshap/output/snake.svg" width="100%" alt="contribution graph being eaten by a green snake" />
 </p>
 
 <p align="center">
