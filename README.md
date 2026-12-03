@@ -6,30 +6,26 @@
   <code>ml enthusiast</code> &nbsp;·&nbsp; <code>full-stack dev</code> &nbsp;·&nbsp; <code>ux designer</code> &nbsp;·&nbsp; <code>professional bug relocator</code>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/druveeshap?style=flat-square&color=00ff41&labelColor=0d1117&label=fellow%20cats" />
+</p>
+
 <br/>
 
-```text
-druveesha@meowbook:~$ whoami
-druveesha perera
-software engineering @ IIT / university of westminster
-i design the buttons. then i make the buttons work. then i make them work again.
-
-druveesha@meowbook:~$ cat status.txt
-currently ........ turning figma frames into real code
-dark mode ........ obviously
-debugging ........ by staring at it until it gets scared
-off the clock .... keyboard, trumpet, cooking beats in ableton
-open to .......... swe internships (the cat in the banner needs a job)
-```
+<p align="center">
+  <img src="about.svg" width="100%" alt="terminal: whoami, druveesha perera, software engineering student, full-stack dev and ui/ux designer, open to swe internships" />
+</p>
 
 <br/>
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <img src="thinking-cat.jpg" width="300" alt="cat thinking hard in front of java code" /><br/>
-      <sub>me reading code i wrote last week like a stranger wrote it</sub>
-    </td
+    <td align="center">
+      <img src="intern-cat.jpg" width="230" alt="kitten in glasses and a pink tie holding a laptop" /><br/>
+      <sub>me showing up to standup after pushing straight to main</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
