@@ -1,70 +1,75 @@
-<!-- ============ BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:6a0dad,100:ff2fd6&height=230&section=header&text=DRUVEESHA%20PERERA&fontSize=64&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20AI&descAlignY=66&descSize=20&stroke=ff2fd6&strokeWidth=2&animation=twinkling" alt="Banner" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=FF2FD6&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Druveesha+%F0%9F%91%8B;Software+Engineering+undergrad+%F0%9F%8E%93;Full-stack+%E2%80%A2+AI-powered+%E2%80%A2+User-focused+%E2%9C%A8;I+design+%F0%9F%8E%A8+%E2%86%92+I+build+%F0%9F%92%BB+%E2%86%92+I+ship+%F0%9F%9A%80" alt="Typing intro" />
-</p>
-
-
----
-
-<h3 align="center"> Full-Stack Developer &nbsp;|&nbsp; UI/UX Designer</h3>
-
-## Tech Stack 
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,py,js,ts,php,cpp,html,css&theme=dark" alt="Languages" />
-</p>
-
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend" />
-</p>
-
-**Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,laravel,spring&theme=dark" alt="Backend" />
-</p>
-
-**Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=dark" alt="Databases" />
-</p>
-
-**AI**
-<p>
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6a0dad?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vector%20DBs-ff2fd6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM%20APIs-0f0c29?style=for-the-badge" />
-</p>
-
-**Tools &amp; Practices**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Tools" />
-  <br/>
-  <img src="https://img.shields.io/badge/TDD-ff2fd6?style=for-the-badge" />
-</p>
-
-**Design &amp; Music**
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ableton&theme=dark" alt="Design and music" />
-  <br/>
-  <img src="https://img.shields.io/badge/FL%20Studio-FF7F00?style=for-the-badge&logo=flstudio&logoColor=white" />
-    <img src="https://img.shields.io/badge/Cubase-C8102E?style=for-the-badge&logo=steinberg&logoColor=white" />
-</p>
-
-## Stats 📊
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=druveeshap&theme=radical" width="95%" />
+  <img src="assets/banner.svg" width="100%" alt="a cat in sunglasses hacking on a toy laptop while green code rains down" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=druveeshap&theme=radical&hide_border=true&background=0f0c29&ring=ff2fd6&fire=ff2fd6&currStreakLabel=ff2fd6" height="180" />
+  <code>ml enthusiast</code> &nbsp;·&nbsp; <code>full-stack dev</code> &nbsp;·&nbsp; <code>ux designer</code> &nbsp;·&nbsp; <code>professional bug relocator</code>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2fd6,50:6a0dad,100:0f0c29&height=120&section=footer" width="100%" />
+<p align="center">
+  <img src="https://img.shields.io/github/followers/druveeshap?style=flat-square&color=00ff41&labelColor=0d1117&label=fellow%20cats" />
+</p>
+
+<br/>
+
+```bash
+druveesha@meowbook:~$ whoami
+druveesha perera
+software engineering @ IIT / university of westminster
+i design the buttons. then i make the buttons work. then i make them work again.
+
+druveesha@meowbook:~$ cat status.txt
+currently ........ turning figma frames into real code
+dark mode ........ obviously
+debugging ........ by staring at it until it gets scared
+off the clock .... keyboard, trumpet, cooking beats in ableton
+open to .......... swe internships (the cat in the banner needs a job)
+```
+
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/thinking-cat.jpg" width="300" alt="cat thinking hard in front of java code" /><br/>
+      <sub>me reading code i wrote last week like a stranger wrote it</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/intern-cat.jpg" width="230" alt="kitten in glasses and a pink tie holding a laptop" /><br/>
+      <sub>me showing up to standup after pushing straight to main</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `$ ls ~/things-i-type-into`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,js,ts,php,cpp,html,css,react,nextjs,tailwind,bootstrap,nodejs,fastapi,laravel&perline=15&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=spring,postgres,mysql,mongodb,sqlite,docker,git,github,figma,ps,ai,ableton&perline=12&theme=dark" />
+  <img src="assets/cubase.svg" width="48" alt="Cubase" title="Cubase" />
+  <img src="assets/flstudio.svg" width="48" alt="FL Studio" title="FL Studio" />
+</p>
+
+<br/>
+
+### `$ git log --since="a year ago" --pretty=green`
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/39d353/druveeshap" width="100%" alt="druveeshap's github contribution graph" />
+</p>
+<p align="center"><sub>every green square is a cat that got fed. every grey one is a cat that did not.</sub></p>
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=druveeshap&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681&stroke=1f2a22" height="170" />
+</p>
+
+<br/>
+
+<p align="center">
+  <sub>no cats were harmed in the making of this readme. several semicolons were.</sub><br/>
+  <sub><code>exit 0 // meow</code></sub>
+</p>
