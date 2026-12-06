@@ -4,7 +4,7 @@ Run by the GitHub workflow every day. Standard library only.
   python stats.py OUT.svg            (needs GITHUB_TOKEN and GH_USER env vars)
   python stats.py OUT.svg --demo     (sample numbers, for previewing)
 """
-import base64, datetime as dt, json, os, random, sys, urllib.request
+import base64, datetime as dt, json, os, random, sys, textwrap, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1]
@@ -122,13 +122,16 @@ tiles = []
 for i, (num, label, joke) in enumerate(TILES):
     x = TX0 + i * TW_
     d = .4 + i * .25
+    # long jokes wrap onto a 2nd line so they never run into the next column
+    lines = textwrap.wrap(joke, 23) or [""]
+    joke_svg = "".join(f'<tspan x="{x + 2}" dy="{0 if n == 0 else 20}">{esc(l)}</tspan>' for n, l in enumerate(lines))
     tiles.append(f'''<g class="up" style="animation-delay:{d:.2f}s">
     <text x="{x}" y="156" font-family="{HEAVY}" font-size="78" font-weight="900" fill="#eafff0" filter="url(#glow)">{esc(num)}</text>
     <text x="{x + 2}" y="188" font-family="{SANS}" font-size="15" font-weight="700" letter-spacing="3" fill="{GREEN}">{esc(label.upper())}</text>
-    <text x="{x + 2}" y="214" font-family="{SANS}" font-size="15" font-style="italic" fill="#8fd3a1">{esc(joke)}</text>
+    <text x="{x + 2}" y="214" font-family="{SANS}" font-size="15" font-style="italic" fill="#8fd3a1">{joke_svg}</text>
   </g>''')
     if i:
-        tiles.append(f'<rect x="{x - 22}" y="100" width="1" height="120" fill="{GREEN}" opacity=".2"/>')
+        tiles.append(f'<rect x="{x - 22}" y="100" width="1" height="140" fill="{GREEN}" opacity=".2"/>')
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <style>
